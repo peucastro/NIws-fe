@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0;1,200;&display=swap");
+
 * {
   margin: 0;
   padding: 0;
@@ -5,8 +7,58 @@
 }
 
 body {
-  font-family: "Arial", sans-serif;
+  font-family: "Poppins", "Arial", sans-serif;
   text-align: center;
+  padding: 20px;
 }
 
-/* Exercise 2: implement the CSS for the page */
+header {
+  color: inherit;
+  text-align: center;
+  padding: 0;
+}
+
+header > h1 {
+  font-size: 3em;
+  color: #b33636;
+}
+
+header > h2 {
+  font-size: 1.2em;
+  color: #2e2e2e;
+  margin-bottom: 1em;
+}
+
+#articles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+  margin: 2em;
+}
+
+.article-card {
+  padding: 2em;
+  border-radius: 10px;
+  max-width: 20em;
+  width: 100%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.article-title {
+  font-size: 1.5em;
+}
+
+.article-title,
+.article-body {
+  margin: 0 0 8px 0;
+}
+
+.article-author {
+  font-size: 0.8em;
+  color: #333;
+}
+
+footer {
+  margin-top: 5em;
+}
