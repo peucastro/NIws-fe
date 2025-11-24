@@ -16,6 +16,30 @@
       <h2>The truth is worth it.</h2>
     </header>
     <main>
+      <form id="article-form">
+        <input
+          type="text"
+          id="title"
+          name="title"
+          placeholder="Title"
+          required
+        />
+        <input
+          type="text"
+          id="author"
+          name="author"
+          placeholder="Author"
+          required
+        />
+        <textarea
+          id="content"
+          name="content"
+          placeholder="Content"
+          required
+          rows="4"
+        ></textarea>
+        <button type="submit">Post Article</button>
+      </form>
       <section id="articles-grid">
         <!-- Articles will be loaded here using JavaScript -->
       </section>

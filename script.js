@@ -64,6 +64,30 @@ document.addEventListener("DOMContentLoaded", () => {
     form.addEventListener("submit", function (event) {
       event.preventDefault(); // Prevent the default form submission
       // ...handle form data here...
+      const title = document.getElementById("title").value;
+      const author = document.getElementById("author").value;
+      const content = document.getElementById("content").value;
+
+      fetch(apiUrl, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          title: title,
+          author: author,
+          content: content,
+        }),
+      })
+        .then(function (response) {
+          if (!response.ok) throw new Error("Failed to create article");
+          form.reset();
+          loadArticles();
+        })
+        .catch(function (error) {
+          alert("Error creating article.");
+          console.error("Error creating article:", error);
+        });
     });
   }
 });

@@ -29,6 +29,33 @@ header > h2 {
   margin-bottom: 1em;
 }
 
+form#article-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin: 2em auto 1em auto;
+  max-width: 25em;
+  width: 100%;
+}
+
+form#article-form input,
+form#article-form textarea {
+  padding: 0.5em;
+  border: 1px solid;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+form#article-form button {
+  margin-top: 0.5em;
+  padding: 0.5em 1em;
+  border-radius: 5px;
+  background: #b33636;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
 #articles-grid {
   display: flex;
   flex-wrap: wrap;
