@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     fetch(apiUrl)
       .then(function (response) {
         // 3. Handle any error
+        if (!response.ok) throw new Error("Network response was not ok");
         return response.json();
       })
       .then(function (newsList) {
@@ -22,6 +23,26 @@ document.addEventListener("DOMContentLoaded", () => {
           // card.className = 'article-card';
           // ... add title, body, author ...
           // articlesGrid.appendChild(card);
+
+          const card = document.createElement("article");
+          card.className = "article-card";
+
+          const title = document.createElement("h3");
+          title.className = "article-title";
+          title.textContent = article.title;
+
+          const body = document.createElement("p");
+          body.className = "article-body";
+          body.textContent = article.content;
+
+          const author = document.createElement("span");
+          author.className = "article-author";
+          author.textContent = article.author;
+
+          card.appendChild(title);
+          card.appendChild(body);
+          card.appendChild(author);
+          articlesGrid.appendChild(card);
         });
       })
       .catch(function (error) {
